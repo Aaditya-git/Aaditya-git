@@ -1,25 +1,78 @@
-<h1 align="center">Hi 👋, I'm Aaditya Bhilegaonkar</h1>     
-<h3 align="center">
-   
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Aaditya Bhilegaonkar: Data Engineer + AI Engineer"/>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aadityabhilegaonkar/) &nbsp; [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/og_aaditya) &nbsp; [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram&logoColor=white)](https://instagram.com/og_aaditya)
+<p align="center">
+  <a href="https://github.com/Aaditya-git">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Bad+data+is+a+business+risk%2C+not+a+ticket.;Every+job+safe+to+re-run.;Catch+it+before+downstream+does." alt="Typing intro" />
+  </a>
+</p>
 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![CockroachLabs](https://img.shields.io/badge/Cockroach%20Labs-6933FF?style=for-the-badge&logo=Cockroach%20Labs&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Aaditya-git&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Aaditya-git&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Aaditya-git&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Aaditya-git&theme=gotham&no-frame=true&no-bg=false&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Aaditya-git&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://www.linkedin.com/in/aadityabhilegaonkar/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://youtu.be/sccuBocRD4s"><img src="https://img.shields.io/badge/60--sec_intro-FF0000?style=flat&logo=youtube&logoColor=white" alt="Intro video"/></a>
+  <img src="https://img.shields.io/badge/Based_in-Sunnyvale%2C_CA-555?style=flat" alt="Location"/>
+  <img src="https://img.shields.io/badge/Open_to-Data_%26_AI_Engineering_roles-2ea44f?style=flat" alt="Open to roles"/>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Aaditya-git&icon=9&color=6)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### The short version
+
+```python
+class Aaditya:
+    role       = "Data Engineer / AI Engineer"
+    experience = "3 years: telecom billing at scale, ed-tech data platforms, LLM research"
+    builds     = ["ETL/ELT pipelines", "data models + warehouses", "LLM + agent systems"]
+    habits     = [
+        "assume the source will misbehave",
+        "make every job safe to re-run",
+        "catch it before downstream does",
+        "know exactly what breaks before shipping a change",
+    ]
+    currently  = "building tools that make data pipelines debug themselves"
+```
+
+---
+
+### Things I built because I needed them
+
+| Project | The problem | What it does |
+|---|---|---|
+| [**blast-radius**](https://github.com/Aaditya-git/blast-radius) | You rename a column and three dashboards break next week | Claude Code skill that traces every downstream consumer across dbt, SQL, Python, notebooks and orchestration, then writes the migration plan |
+| [**agentic-data-engineering-platform**](https://github.com/Aaditya-git/agentic-data-engineering-platform) | Writing the same pipeline boilerplate over and over | Multi-agent ETL builder on Google ADK: describe a pipeline in YAML, agents generate and orchestrate it on BigQuery or DuckDB |
+| [**cc-catalyst**](https://github.com/Aaditya-git/cc-catalyst) | AI coding sessions burn tokens on noise | Local proxy for Claude Code that trims token usage without hurting output quality |
+| [**chatgpt-kg**](https://github.com/Aaditya-git/chatgpt-kg) | Years of chat history, none of it searchable | Personal knowledge graph from ChatGPT exports in Neo4j, served to Claude Code through an MCP tool |
+| [**LaRA**](https://github.com/Aaditya-git/LaRA) | RAG vs long-context benchmarks need a GPU cluster | Benchmark with a fully local Ollama run path, so RAG vs long-context LLM studies run on a laptop |
+| [**snowflake-dbt-analytics**](https://github.com/Aaditya-git/snowflake-dbt-analytics) | Raw JSON and Parquet nobody can query | ELT on Snowflake with dbt: star schema, tests and docs |
+| [**PYSPARK**](https://github.com/Aaditya-git/PYSPARK) | PySpark tutorials skip the parts that matter | Zero-to-working PySpark notebooks, my most starred repo |
+
+---
+
+### My stack, laid out the way I use it
+
+```mermaid
+%%{init: {'theme':'dark', 'themeVariables': {'fontFamily':'Fira Code, monospace'}}}%%
+flowchart LR
+    S["🛰️ Sources<br/>Kafka · APIs · S3 · Oracle"] --> I["📥 Ingest<br/>Python · Fivetran · Airflow"]
+    I --> T["⚙️ Transform<br/>Spark · dbt · SQL"]
+    T --> W["🏛️ Warehouse<br/>Snowflake · BigQuery · Redshift"]
+    W --> A["🤖 AI layer<br/>LLMs · RAG · Agents · MCP"]
+    T -.-> Q["🛡️ Guardrails<br/>tests · lineage · blast-radius"]
+    Q -.-> W
+
+    classDef stage fill:#0d1117,stroke:#36BCF7,stroke-width:2px,color:#e6edf3
+    classDef guard fill:#0d1117,stroke:#2ea44f,stroke-width:2px,color:#e6edf3,stroke-dasharray:4 3
+    class S,I,T,W,A stage
+    class Q guard
+```
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,kafka,postgres,mongodb,aws,gcp,docker,kubernetes,terraform,githubactions,fastapi,pytorch,linux,git&perline=14" alt="Tools"/>
+</p>
+
+---
+
+<p align="center">
+  <b>Hiring for data or AI engineering?</b> The fastest way to reach me is <a href="https://www.linkedin.com/in/aadityabhilegaonkar/">LinkedIn</a>.
+</p>
