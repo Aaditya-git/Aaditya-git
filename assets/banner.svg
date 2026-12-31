@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070d"/>
+      <stop offset="0.55" stop-color="#0b1424"/>
+      <stop offset="1" stop-color="#071a1f"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#36BCF7" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#36BCF7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#36BCF7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <style>
+      .pipe { fill: none; stroke: #36BCF7; stroke-opacity: 0.18; stroke-width: 2; }
+      .pipe2 { fill: none; stroke: #2ea44f; stroke-opacity: 0.18; stroke-width: 2; }
+      .flow { fill: none; stroke: #36BCF7; stroke-width: 2.5; stroke-linecap: round;
+              stroke-dasharray: 14 90; animation: dash 4s linear infinite; }
+      .flow.g { stroke: #2ea44f; animation-duration: 5.5s; }
+      .flow.s { animation-duration: 3.2s; }
+      .node { fill: #0d1117; stroke: #36BCF7; stroke-width: 2; }
+      .node.g { stroke: #2ea44f; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .d1 { animation-delay: .4s } .d2 { animation-delay: .8s } .d3 { animation-delay: 1.2s } .d4 { animation-delay: 1.6s }
+      .name { font: 700 58px 'Fira Code', 'JetBrains Mono', Menlo, Consolas, monospace; fill: #e6edf3; letter-spacing: 1px; }
+      .tag  { font: 400 20px 'Fira Code', 'JetBrains Mono', Menlo, Consolas, monospace; fill: #36BCF7; }
+      .lbl  { font: 500 12px 'Fira Code', Menlo, Consolas, monospace; fill: #8b949e; letter-spacing: 2px; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      .fade { animation: fadein 1.6s ease-out both; }
+      @keyframes dash { to { stroke-dashoffset: -208; } }
+      @keyframes pulse { 0%,100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.35); } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes fadein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <ellipse cx="600" cy="150" rx="420" ry="120" fill="url(#glow)"/>
+
+  <!-- pipelines -->
+  <path id="p1" class="pipe"  d="M0 70 C 200 70, 260 40, 420 40 S 700 70, 900 60 S 1100 40, 1200 50"/>
+  <path class="flow"          d="M0 70 C 200 70, 260 40, 420 40 S 700 70, 900 60 S 1100 40, 1200 50"/>
+  <path class="pipe2"         d="M0 270 C 180 270, 300 290, 480 285 S 760 250, 940 262 S 1120 290, 1200 280"/>
+  <path class="flow g"        d="M0 270 C 180 270, 300 290, 480 285 S 760 250, 940 262 S 1120 290, 1200 280"/>
+  <path class="pipe"          d="M0 300 C 240 300, 420 305, 640 302 S 1000 296, 1200 304"/>
+  <path class="flow s"        d="M0 300 C 240 300, 420 305, 640 302 S 1000 296, 1200 304"/>
+
+  <!-- stage nodes on the top pipe -->
+  <g>
+    <circle class="node pulse"    cx="120"  cy="66" r="6"/>
+    <circle class="node pulse d1" cx="420"  cy="40" r="6"/>
+    <circle class="node pulse d2" cx="660"  cy="58" r="6"/>
+    <circle class="node pulse d3" cx="900"  cy="60" r="6"/>
+    <circle class="node g pulse d4" cx="1110" cy="44" r="6"/>
+    <text class="lbl" x="120"  y="96" text-anchor="middle">SOURCE</text>
+    <text class="lbl" x="420"  y="22" text-anchor="middle">INGEST</text>
+    <text class="lbl" x="660"  y="88" text-anchor="middle">TRANSFORM</text>
+    <text class="lbl" x="900"  y="90" text-anchor="middle">WAREHOUSE</text>
+    <text class="lbl" x="1110" y="26" text-anchor="middle">AI</text>
+  </g>
+
+  <!-- title -->
+  <g class="fade">
+    <text class="name" x="600" y="172" text-anchor="middle">Aaditya Bhilegaonkar</text>
+    <text class="tag"  x="600" y="214" text-anchor="middle">Data Engineer + AI Engineer  //  pipelines that expect to break<tspan class="cursor">_</tspan></text>
+  </g>
+</svg>
